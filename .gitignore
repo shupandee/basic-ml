@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+.env
+
+# Data and generated files
+data/
+outputs/
+*.h5
+*.keras
+*.ckpt*
+*.pb
+*.zip
+*.tar.gz
+*.npz
+
+.DS_Store

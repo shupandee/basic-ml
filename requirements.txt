@@ -1,0 +1,7 @@
+tensorflow>=2.15
+numpy
+pandas
+scikit-learn
+matplotlib
+pillow
+yfinance  # only for 13 (stock prices); data is cached after the first run

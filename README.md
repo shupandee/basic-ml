@@ -1,0 +1,42 @@
+# basic-ml
+
+Basic machine learning and deep learning exercises in TensorFlow and Keras, from tensor operations and linear regression up to CNNs, RNNs and LSTMs. Each folder is a small, self-contained script with its own README and a sample run's output.
+
+## Setup
+
+```bash
+python -m venv venv && source venv/bin/activate
+pip install -r requirements.txt
+```
+
+Then `cd` into a folder and run its script. Most exercises download their data automatically through Keras or a public URL; the few that need a manual download say so in their README. Everything trains on a CPU in a few minutes.
+
+## Exercises
+
+<!-- INDEX:START -->
+| # | Topic | Folder |
+|---|---|---|
+<!-- INDEX:END -->
+
+## Coming up
+
+<!-- UPCOMING:START -->
+- 01: Tensor basics
+- 02: Linear regression with gradient descent
+- 03: MNIST digits with a dense network
+- 04: Pass/fail prediction from study hours
+- 05: Diabetes prediction (Pima Indians)
+- 06: Iris flower classification
+- 07: Exam marks regression
+- 08: CNN on MNIST
+- 09: CNN on Fashion-MNIST
+- 10: Cats vs. dogs CNN
+- 11: Traffic sign recognition (GTSRB)
+- 12: SimpleRNN: next number in a sequence
+- 13: Stock price prediction with SimpleRNN
+- 14: IMDB sentiment with SimpleRNN
+- 15: LSTM: next number in a sequence
+- 16: IMDB sentiment with LSTM
+- 17: Weather forecasting with LSTM
+- 18: SimpleRNN vs. LSTM on a time series
+<!-- UPCOMING:END -->
