@@ -1,0 +1,11 @@
+Epoch    0  MSE = 446.399994
+Epoch  400  MSE = 0.001231
+Epoch  800  MSE = 0.000000
+Epoch 1200  MSE = 0.000000
+Epoch 1600  MSE = 0.000000
+
+Learned slope (lakhs per sq.ft.) = 0.020000
+Learned intercept (lakhs)        = 0.000039
+Final MSE                        = 0.00000000
+
+Predicted price for 1100 sq.ft.  = 22.0000 lakhs

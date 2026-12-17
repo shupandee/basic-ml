@@ -17,12 +17,12 @@ Then `cd` into a folder and run its script. Most exercises download their data a
 | # | Topic | Folder |
 |---|---|---|
 | 01 | Tensor basics | [01_tensor_basics](./01_tensor_basics) |
+| 02 | Linear regression with gradient descent | [02_linear_regression_gd](./02_linear_regression_gd) |
 <!-- INDEX:END -->
 
 ## Coming up
 
 <!-- UPCOMING:START -->
-- 02: Linear regression with gradient descent
 - 03: MNIST digits with a dense network
 - 04: Pass/fail prediction from study hours
 - 05: Diabetes prediction (Pima Indians)
