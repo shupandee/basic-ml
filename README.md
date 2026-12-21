@@ -21,12 +21,12 @@ Then `cd` into a folder and run its script. Most exercises download their data a
 | 03 | MNIST digits with a dense network | [03_mnist_dense](./03_mnist_dense) |
 | 04 | Pass/fail prediction from study hours | [04_pass_fail_ann](./04_pass_fail_ann) |
 | 05 | Diabetes prediction (Pima Indians) | [05_diabetes_classification](./05_diabetes_classification) |
+| 06 | Iris flower classification | [06_iris_classification](./06_iris_classification) |
 <!-- INDEX:END -->
 
 ## Coming up
 
 <!-- UPCOMING:START -->
-- 06: Iris flower classification
 - 07: Exam marks regression
 - 08: CNN on MNIST
 - 09: CNN on Fashion-MNIST
