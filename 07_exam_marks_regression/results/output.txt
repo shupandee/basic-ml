@@ -1,0 +1,36 @@
+   Hours  Attendance  Assignment  Marks
+0   3.75       82.10        1.03  40.08
+1   9.51       54.21        9.03  69.96
+2   7.32       58.08        5.05  56.49
+3   5.99       94.93        8.26  65.85
+4   1.56       80.32        3.20  35.08
+Records: 200
+Model: "sequential"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Layer (type)                    ┃ Output Shape           ┃       Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ dense (Dense)                   │ (None, 32)             │           128 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_1 (Dense)                 │ (None, 16)             │           528 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_2 (Dense)                 │ (None, 1)              │            17 │
+└─────────────────────────────────┴────────────────────────┴───────────────┘
+ Total params: 673 (2.63 KB)
+ Trainable params: 673 (2.63 KB)
+ Non-trainable params: 0 (0.00 B)
+Test MAE = 2.269, MSE = 8.185, RMSE = 2.861
+
+Actual vs Predicted (first 8 test students):
+  actual =  47.84   predicted =  48.59
+  actual =  33.14   predicted =  33.16
+  actual =  51.81   predicted =  52.20
+  actual =  54.55   predicted =  55.71
+  actual =  24.60   predicted =  26.31
+  actual =  59.77   predicted =  61.08
+  actual =  79.86   predicted =  79.21
+  actual =  58.67   predicted =  53.57
+
+New students [hours, attendance, assignment] -> predicted marks
+  [8, 90, 9] -> 77.75
+  [3, 60, 4] -> 35.76
+  [5, 75, 7] -> 56.38
