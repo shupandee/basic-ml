@@ -23,12 +23,12 @@ Then `cd` into a folder and run its script. Most exercises download their data a
 | 05 | Diabetes prediction (Pima Indians) | [05_diabetes_classification](./05_diabetes_classification) |
 | 06 | Iris flower classification | [06_iris_classification](./06_iris_classification) |
 | 07 | Exam marks regression | [07_exam_marks_regression](./07_exam_marks_regression) |
+| 08 | CNN on MNIST | [08_mnist_cnn](./08_mnist_cnn) |
 <!-- INDEX:END -->
 
 ## Coming up
 
 <!-- UPCOMING:START -->
-- 08: CNN on MNIST
 - 09: CNN on Fashion-MNIST
 - 10: Cats vs. dogs CNN
 - 11: Traffic sign recognition (GTSRB)
