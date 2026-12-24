@@ -1,0 +1,63 @@
+Model: "sequential"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Layer (type)                    ┃ Output Shape           ┃       Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ conv2d (Conv2D)                 │ (None, 26, 26, 32)     │           320 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling2d (MaxPooling2D)    │ (None, 13, 13, 32)     │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d_1 (Conv2D)               │ (None, 11, 11, 64)     │        18,496 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling2d_1 (MaxPooling2D)  │ (None, 5, 5, 64)       │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ flatten (Flatten)               │ (None, 1600)           │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense (Dense)                   │ (None, 128)            │       204,928 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout (Dropout)               │ (None, 128)            │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_1 (Dense)                 │ (None, 10)             │         1,290 │
+└─────────────────────────────────┴────────────────────────┴───────────────┘
+ Total params: 225,034 (879.04 KB)
+ Trainable params: 225,034 (879.04 KB)
+ Non-trainable params: 0 (0.00 B)
+Epoch 1/5
+422/422 - 3s - 8ms/step - accuracy: 0.7793 - loss: 0.6131 - val_accuracy: 0.8577 - val_loss: 0.3878
+Epoch 2/5
+422/422 - 3s - 6ms/step - accuracy: 0.8604 - loss: 0.3838 - val_accuracy: 0.8822 - val_loss: 0.3284
+Epoch 3/5
+422/422 - 3s - 7ms/step - accuracy: 0.8803 - loss: 0.3303 - val_accuracy: 0.8893 - val_loss: 0.3012
+Epoch 4/5
+422/422 - 3s - 6ms/step - accuracy: 0.8904 - loss: 0.3015 - val_accuracy: 0.8975 - val_loss: 0.2813
+Epoch 5/5
+422/422 - 3s - 6ms/step - accuracy: 0.8982 - loss: 0.2790 - val_accuracy: 0.9035 - val_loss: 0.2691
+
+Training accuracy: 0.9133
+Test accuracy:     0.8996
+
+Classification report (test set):
+              precision    recall  f1-score   support
+
+ T-shirt/top      0.823     0.876     0.849      1000
+     Trouser      0.992     0.973     0.982      1000
+    Pullover      0.854     0.851     0.852      1000
+       Dress      0.894     0.913     0.904      1000
+        Coat      0.773     0.900     0.832      1000
+      Sandal      0.978     0.977     0.977      1000
+       Shirt      0.793     0.605     0.686      1000
+     Sneaker      0.941     0.972     0.956      1000
+         Bag      0.973     0.978     0.976      1000
+  Ankle boot      0.977     0.951     0.964      1000
+
+    accuracy                          0.900     10000
+   macro avg      0.900     0.900     0.898     10000
+weighted avg      0.900     0.900     0.898     10000
+
+Test image 0: predicted = Ankle boot, actual = Ankle boot
+Test image 1: predicted = Pullover, actual = Pullover
+Test image 2: predicted = Trouser, actual = Trouser
+Test image 3: predicted = Trouser, actual = Trouser
+Test image 4: predicted = Shirt, actual = Shirt
+Test image 5: predicted = Trouser, actual = Trouser
+Test image 6: predicted = Coat, actual = Coat
+Test image 7: predicted = Shirt, actual = Shirt
