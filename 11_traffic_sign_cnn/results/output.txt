@@ -1,0 +1,55 @@
+Train: (33359, 32, 32, 3)  Val: (5850, 32, 32, 3)  Test: (12630, 32, 32, 3)  Classes: 43
+Model: "sequential"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Layer (type)                    ┃ Output Shape           ┃       Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ conv2d (Conv2D)                 │ (None, 32, 32, 32)     │           896 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling2d (MaxPooling2D)    │ (None, 16, 16, 32)     │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d_1 (Conv2D)               │ (None, 16, 16, 64)     │        18,496 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling2d_1 (MaxPooling2D)  │ (None, 8, 8, 64)       │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ conv2d_2 (Conv2D)               │ (None, 8, 8, 128)      │        73,856 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ max_pooling2d_2 (MaxPooling2D)  │ (None, 4, 4, 128)      │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ flatten (Flatten)               │ (None, 2048)           │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense (Dense)                   │ (None, 128)            │       262,272 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dropout (Dropout)               │ (None, 128)            │             0 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense_1 (Dense)                 │ (None, 43)             │         5,547 │
+└─────────────────────────────────┴────────────────────────┴───────────────┘
+ Total params: 361,067 (1.38 MB)
+ Trainable params: 361,067 (1.38 MB)
+ Non-trainable params: 0 (0.00 B)
+Epoch 1/8
+261/261 - 5s - 20ms/step - accuracy: 0.3232 - loss: 2.4355 - val_accuracy: 0.6147 - val_loss: 1.2923
+Epoch 2/8
+261/261 - 4s - 15ms/step - accuracy: 0.7179 - loss: 0.8955 - val_accuracy: 0.8263 - val_loss: 0.6154
+Epoch 3/8
+261/261 - 4s - 15ms/step - accuracy: 0.8638 - loss: 0.4286 - val_accuracy: 0.8785 - val_loss: 0.4357
+Epoch 4/8
+261/261 - 4s - 16ms/step - accuracy: 0.9143 - loss: 0.2672 - val_accuracy: 0.9185 - val_loss: 0.3184
+Epoch 5/8
+261/261 - 4s - 15ms/step - accuracy: 0.9391 - loss: 0.1929 - val_accuracy: 0.9368 - val_loss: 0.2690
+Epoch 6/8
+261/261 - 4s - 16ms/step - accuracy: 0.9552 - loss: 0.1434 - val_accuracy: 0.9373 - val_loss: 0.2246
+Epoch 7/8
+261/261 - 5s - 20ms/step - accuracy: 0.9626 - loss: 0.1175 - val_accuracy: 0.9455 - val_loss: 0.2310
+Epoch 8/8
+261/261 - 5s - 19ms/step - accuracy: 0.9693 - loss: 0.0958 - val_accuracy: 0.9472 - val_loss: 0.2476
+
+Training accuracy: 0.9976
+Test accuracy (official GTSRB test set): 0.9365
+Test image 12235: predicted = Right-of-way at intersection, actual = Right-of-way at intersection
+Test image 1580: predicted = End speed limit 80, actual = End speed limit 80
+Test image 6833: predicted = Speed limit 50, actual = Speed limit 50
+Test image 970: predicted = Priority road, actual = Priority road
+Test image 9378: predicted = No passing, actual = No passing
+Test image 11184: predicted = Speed limit 60, actual = Speed limit 60
+Test image 327: predicted = Keep right, actual = Keep right
+Test image 8012: predicted = Road work, actual = Road work

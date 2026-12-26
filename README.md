@@ -26,12 +26,12 @@ Then `cd` into a folder and run its script. Most exercises download their data a
 | 08 | CNN on MNIST | [08_mnist_cnn](./08_mnist_cnn) |
 | 09 | CNN on Fashion-MNIST | [09_fashion_mnist_cnn](./09_fashion_mnist_cnn) |
 | 10 | Cats vs. dogs CNN | [10_cats_vs_dogs_cnn](./10_cats_vs_dogs_cnn) |
+| 11 | Traffic sign recognition (GTSRB) | [11_traffic_sign_cnn](./11_traffic_sign_cnn) |
 <!-- INDEX:END -->
 
 ## Coming up
 
 <!-- UPCOMING:START -->
-- 11: Traffic sign recognition (GTSRB)
 - 12: SimpleRNN: next number in a sequence
 - 13: Stock price prediction with SimpleRNN
 - 14: IMDB sentiment with SimpleRNN
