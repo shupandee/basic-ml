@@ -1,0 +1,26 @@
+Train sequences: 160  Held-out sequences: 40
+Input shape for RNN: (160, 4, 1)
+Model: "sequential"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Layer (type)                    ┃ Output Shape           ┃       Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ simple_rnn (SimpleRNN)          │ (None, 32)             │         1,088 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense (Dense)                   │ (None, 1)              │            33 │
+└─────────────────────────────────┴────────────────────────┴───────────────┘
+ Total params: 1,121 (4.38 KB)
+ Trainable params: 1,121 (4.38 KB)
+ Non-trainable params: 0 (0.00 B)
+Held-out MAE = 0.208, RMSE = 0.225
+Some held-out predictions:
+  [10, 16, 22, 28] -> predicted 34.26 (true 34)
+  [2, 8, 14, 20] -> predicted 26.26 (true 26)
+  [4, 5, 6, 7] -> predicted 7.95 (true 8)
+  [16, 25, 34, 43] -> predicted 52.13 (true 52)
+  [13, 22, 31, 40] -> predicted 49.20 (true 49)
+
+Given examples:
+  [1, 2, 3, 4] -> 4.92  (rounded 5)
+  [2, 4, 6, 8] -> 10.01  (rounded 10)
+  [3, 6, 9, 12] -> 15.09  (rounded 15)
+  [5, 10, 15, 20] -> 25.22  (rounded 25)
