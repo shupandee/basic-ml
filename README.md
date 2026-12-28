@@ -28,12 +28,12 @@ Then `cd` into a folder and run its script. Most exercises download their data a
 | 10 | Cats vs. dogs CNN | [10_cats_vs_dogs_cnn](./10_cats_vs_dogs_cnn) |
 | 11 | Traffic sign recognition (GTSRB) | [11_traffic_sign_cnn](./11_traffic_sign_cnn) |
 | 12 | SimpleRNN: next number in a sequence | [12_simple_rnn_sequence](./12_simple_rnn_sequence) |
+| 13 | Stock price prediction with SimpleRNN | [13_stock_price_rnn](./13_stock_price_rnn) |
 <!-- INDEX:END -->
 
 ## Coming up
 
 <!-- UPCOMING:START -->
-- 13: Stock price prediction with SimpleRNN
 - 14: IMDB sentiment with SimpleRNN
 - 15: LSTM: next number in a sequence
 - 16: IMDB sentiment with LSTM

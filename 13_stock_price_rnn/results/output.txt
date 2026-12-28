@@ -1,0 +1,19 @@
+Days of data: 2515  from 2015-01-02 to 2024-12-30
+X_train: (2002, 10, 1)  X_test: (503, 10, 1)
+Model: "sequential"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Layer (type)                    ┃ Output Shape           ┃       Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ simple_rnn (SimpleRNN)          │ (None, 50)             │         2,600 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense (Dense)                   │ (None, 1)              │            51 │
+└─────────────────────────────────┴────────────────────────┴───────────────┘
+ Total params: 2,651 (10.36 KB)
+ Trainable params: 2,651 (10.36 KB)
+ Non-trainable params: 0 (0.00 B)
+Final train loss = 0.000112, val loss = 0.000524
+
+Test MAE  = 3.119 USD
+Test RMSE = 4.058 USD
+Naive baseline (yesterday's close) RMSE = 2.533 USD
+Next-day prediction after last date: 246.86 vs actual 250.19
