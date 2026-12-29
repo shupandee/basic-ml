@@ -29,12 +29,12 @@ Then `cd` into a folder and run its script. Most exercises download their data a
 | 11 | Traffic sign recognition (GTSRB) | [11_traffic_sign_cnn](./11_traffic_sign_cnn) |
 | 12 | SimpleRNN: next number in a sequence | [12_simple_rnn_sequence](./12_simple_rnn_sequence) |
 | 13 | Stock price prediction with SimpleRNN | [13_stock_price_rnn](./13_stock_price_rnn) |
+| 14 | IMDB sentiment with SimpleRNN | [14_imdb_sentiment_rnn](./14_imdb_sentiment_rnn) |
 <!-- INDEX:END -->
 
 ## Coming up
 
 <!-- UPCOMING:START -->
-- 14: IMDB sentiment with SimpleRNN
 - 15: LSTM: next number in a sequence
 - 16: IMDB sentiment with LSTM
 - 17: Weather forecasting with LSTM
