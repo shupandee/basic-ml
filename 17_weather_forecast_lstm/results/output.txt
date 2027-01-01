@@ -1,0 +1,20 @@
+Days: 3650  from 1981-01-01 to 1990-12-31
+X_train: (2913, 7, 1)  X_test: (730, 7, 1)
+Model: "sequential"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Layer (type)                    ┃ Output Shape           ┃       Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ lstm (LSTM)                     │ (None, 32)             │         4,352 │
+├─────────────────────────────────┼────────────────────────┼───────────────┤
+│ dense (Dense)                   │ (None, 1)              │            33 │
+└─────────────────────────────────┴────────────────────────┴───────────────┘
+ Total params: 4,385 (17.13 KB)
+ Trainable params: 4,385 (17.13 KB)
+ Non-trainable params: 0 (0.00 B)
+Final train loss = 0.00915, val loss = 0.00921
+
+Test MAE  = 1.759 °C
+Test RMSE = 2.249 °C
+Naive baseline (yesterday's temp) RMSE = 2.481 °C
+Last 7 days: [12.9, 14.6, 14.0, 13.6, 13.5, 15.7, 13.0]
+Predicted temperature for next day (1991-01-01): 13.07 °C

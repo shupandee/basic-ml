@@ -32,11 +32,11 @@ Then `cd` into a folder and run its script. Most exercises download their data a
 | 14 | IMDB sentiment with SimpleRNN | [14_imdb_sentiment_rnn](./14_imdb_sentiment_rnn) |
 | 15 | LSTM: next number in a sequence | [15_lstm_sequence](./15_lstm_sequence) |
 | 16 | IMDB sentiment with LSTM | [16_imdb_sentiment_lstm](./16_imdb_sentiment_lstm) |
+| 17 | Weather forecasting with LSTM | [17_weather_forecast_lstm](./17_weather_forecast_lstm) |
 <!-- INDEX:END -->
 
 ## Coming up
 
 <!-- UPCOMING:START -->
-- 17: Weather forecasting with LSTM
 - 18: SimpleRNN vs. LSTM on a time series
 <!-- UPCOMING:END -->
